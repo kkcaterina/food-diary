@@ -1,0 +1,252 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Овсяная каша",
+      "category": "Крупы",
+      "calories": 342,
+      "protein": 12.3,
+      "fat": 6.1,
+      "carbs": 59.5,
+      "addedDate": "2024-09-01",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 2,
+      "name": "Куриная грудка",
+      "category": "Мясо",
+      "calories": 165,
+      "protein": 31,
+      "fat": 3.6,
+      "carbs": 0,
+      "addedDate": "2024-10-15",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 3,
+      "name": "Молоко 2.5%",
+      "category": "Молочное",
+      "calories": 52,
+      "protein": 2.8,
+      "fat": 2.5,
+      "carbs": 4.7,
+      "addedDate": "2024-11-20",
+      "status": "excluded",
+      "excludeReason": "Аллергия"
+    },
+    {
+      "id": 4,
+      "name": "Гречка",
+      "category": "Крупы",
+      "calories": 343,
+      "protein": 13.1,
+      "fat": 3.4,
+      "carbs": 71.5,
+      "addedDate": "2024-09-05",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 5,
+      "name": "Рис белый",
+      "category": "Крупы",
+      "calories": 344,
+      "protein": 6.7,
+      "fat": 0.7,
+      "carbs": 78.9,
+      "addedDate": "2024-09-10",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 6,
+      "name": "Говядина",
+      "category": "Мясо",
+      "calories": 250,
+      "protein": 26,
+      "fat": 16,
+      "carbs": 0,
+      "addedDate": "2024-10-20",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 7,
+      "name": "Индейка",
+      "category": "Мясо",
+      "calories": 150,
+      "protein": 29,
+      "fat": 2.5,
+      "carbs": 0,
+      "addedDate": "2024-10-25",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 8,
+      "name": "Лосось",
+      "category": "Рыба",
+      "calories": 208,
+      "protein": 20,
+      "fat": 13,
+      "carbs": 0,
+      "addedDate": "2024-11-01",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 9,
+      "name": "Треска",
+      "category": "Рыба",
+      "calories": 82,
+      "protein": 18,
+      "fat": 0.7,
+      "carbs": 0,
+      "addedDate": "2024-11-05",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 10,
+      "name": "Творог 5%",
+      "category": "Молочное",
+      "calories": 121,
+      "protein": 17,
+      "fat": 5,
+      "carbs": 3,
+      "addedDate": "2024-11-10",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 11,
+      "name": "Кефир 1%",
+      "category": "Молочное",
+      "calories": 40,
+      "protein": 3,
+      "fat": 1,
+      "carbs": 4,
+      "addedDate": "2024-11-12",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 12,
+      "name": "Сыр твёрдый",
+      "category": "Молочное",
+      "calories": 352,
+      "protein": 25,
+      "fat": 27,
+      "carbs": 2,
+      "addedDate": "2024-11-15",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 13,
+      "name": "Брокколи",
+      "category": "Овощи",
+      "calories": 34,
+      "protein": 2.8,
+      "fat": 0.4,
+      "carbs": 7,
+      "addedDate": "2024-11-18",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 14,
+      "name": "Морковь",
+      "category": "Овощи",
+      "calories": 41,
+      "protein": 0.9,
+      "fat": 0.2,
+      "carbs": 9.6,
+      "addedDate": "2024-11-20",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 15,
+      "name": "Яблоко",
+      "category": "Фрукты",
+      "calories": 52,
+      "protein": 0.3,
+      "fat": 0.2,
+      "carbs": 14,
+      "addedDate": "2024-11-22",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 16,
+      "name": "Банан",
+      "category": "Фрукты",
+      "calories": 89,
+      "protein": 1.1,
+      "fat": 0.3,
+      "carbs": 22.8,
+      "addedDate": "2024-11-25",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 17,
+      "name": "Апельсин",
+      "category": "Фрукты",
+      "calories": 47,
+      "protein": 0.9,
+      "fat": 0.1,
+      "carbs": 11.8,
+      "addedDate": "2024-11-28",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 18,
+      "name": "Зелёный чай",
+      "category": "Напитки",
+      "calories": 1,
+      "protein": 0,
+      "fat": 0,
+      "carbs": 0,
+      "addedDate": "2024-12-01",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 19,
+      "name": "Йогурт натуральный",
+      "category": "Молочное",
+      "calories": 60,
+      "protein": 5,
+      "fat": 3,
+      "carbs": 4,
+      "addedDate": "2024-12-03",
+      "status": "active",
+      "excludeReason": ""
+    },
+    {
+      "id": 20,
+      "name": "Тёмный шоколад",
+      "category": "Десерты",
+      "calories": 546,
+      "protein": 6.2,
+      "fat": 31,
+      "carbs": 61,
+      "addedDate": "2024-12-05",
+      "status": "excluded",
+      "excludeReason": "Высокая калорийность"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "username": "user",
+      "password": "12345",
+      "name": "Пользователь"
+    }
+  ]
+}

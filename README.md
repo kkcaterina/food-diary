@@ -1,38 +1,62 @@
-# Quasar App (diary-food)
+# Дневник питания
 
-## Install the dependencies
+Учебное SPA-приложение на **Vue 3 + Quasar + Pinia + Axios + JSON Server**.
+Позволяет вести список продуктов с КБЖУ, фильтровать, редактировать и удалять
+записи, а также просматривать высокобелковые и низкокалорийные продукты.
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
+## Стек
 
-### Start the app in development mode (HMR, error reporting, etc.)
+- Vue 3 (Composition API, `<script setup>`)
+- Quasar Framework (CLI + Vite)
+- Pinia — управление состоянием
+- Axios — HTTP-запросы
+- JSON Server — учебный backend
 
-```bash
-quasar dev
-```
-
-### Format & Lint the files
-
-```bash
-pnpm run lint
-# or: yarn/npm/bun run lint
-```
-
-...or just check formatting & linting:
+## Установка
 
 ```bash
-pnpm run lint:check
-# or: yarn/npm/bun run lint:check
+npm install
+npm install -D json-server@0.17.4
+npm install axios@1
 ```
 
-### Build the app for production
+## Запуск
+
+Из корня проекта запускаются **два терминала**.
+
+### Терминал 1 — учебный сервер (JSON Server)
 
 ```bash
-quasar build
+npm run api
 ```
 
-### Customize the configuration
+### Терминал 2 — клиент (Quasar dev)
 
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
+```bash
+npm run dev
+```
+
+> Оба терминала должны быть открыты одновременно: без JSON Server приложение
+> покажет ошибку сети и не сможет загрузить или сохранить данные.
+
+## Сборка
+
+```bash
+npm run build
+```
+
+## Учебная учётная запись
+
+| Логин | Пароль |
+|---|---|
+| `user` | `12345` |
+
+## Маршруты
+
+- `/login` — вход
+- `/` — главная (статистика)
+- `/products` — таблица продуктов
+- `/products/:id` — детали продукта
+- `/high-protein` — высокобелковые продукты
+- `/low-calorie` — низкокалорийные продукты
+- `/about` — о приложении
