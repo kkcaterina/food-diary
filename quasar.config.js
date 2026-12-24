@@ -35,11 +35,15 @@ export default defineConfig((/* ctx */) => {
         // browser: 'baseline-widely-available',
         // node: 'node22'
       },
-
+      build: {
+        env: {
+          API_URL: process.env.API_URL || 'http://localhost:3000',
+        },
+      },
       // https://v2.quasar.dev/quasar-cli-vite/page-routing-with-vue-router#filename-based-routing
       // filenameBasedRouting: true,
-
-      vueRouterMode: 'hash' // available values: 'hash', 'history'
+      vueRouterMode: 'hash', // available values: 'hash', 'history'
+      publicPath: '/food-diary/'
       // vueRouterBase,
 
       // publicPath: '/',
